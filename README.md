@@ -4,7 +4,7 @@ Lò sấy (ESP32-S3 + màn hình ESP32 CYD 3.5") tải bản cập nhật từ k
 
 | Đường dẫn | Nội dung |
 |---|---|
-| `manifest.txt` | Bản mới nhất: phiên bản, tên file, cỡ (byte), MD5 |
+| `manifest.txt` | Bản mới nhất: phiên bản, tên file, cỡ (byte), MD5; mỗi dòng `note=` là một điểm mới hiện trên lò |
 | `v<phiên bản>/LoSay_Controller_S3_v<phiên bản>.bin` | Firmware bộ điều khiển ESP32-S3 |
 | `v<phiên bản>/LoSay_HMI_CYD35_v<phiên bản>.bin` | Firmware màn hình |
 
