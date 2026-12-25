@@ -1,7 +1,7 @@
-version=0.1.4TECHTEST
-s3_file=LoSay_Controller_S3_v0.1.4TECHTEST.bin
-s3_size=1190288
-s3_md5=1ee5af18084aab00ca323b6c3ccaf23b
-hmi_file=LoSay_HMI_CYD35_v0.1.4TECHTEST.bin
-hmi_size=878128
-hmi_md5=2c447bd997ae90de03441aa98c12919c
+version=0.2.0TEST
+s3_file=LoSay_Controller_S3_v0.2.0TEST.bin
+s3_size=1202304
+s3_md5=0bb7e11877c0a75f774bfcd9247a60dc
+hmi_file=LoSay_HMI_CYD35_v0.2.0TEST.bin
+hmi_size=882320
+hmi_md5=6133cf59f1756f7e4a9e40e03fef5386
